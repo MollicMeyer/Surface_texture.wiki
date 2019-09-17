@@ -23,10 +23,7 @@ Several subregions of Dows till are recognized within the Des Moines lobe. These
 
 So what happened to the loess during this time? The Sheldon Creek Formation was deposited prior to the Peoria Loess period, and is therefore capped by loess to the west of the Des Moines Lobe in the Hartley Plains (see below). But, the Sheldon creek can still occur at the surface where fluvial incision has eroded the loess cap. The Des Moines Lobe did not surge southward until toward the end of loess deposition and subsequently buried all previous deposits.
 
-![](https://github.com/MollicMeyer/Surface_texture/blob/master/PrintPhysSCTillv2.tif)
-
-
-
+![](PrintPhysSCTillv3.png)
 
 So, why do we care about all this? It's important to understand parent material provenance in order to map surface soil texture. And here, texture matters. The figure below gives evidence for texture differentiation of all the tills in Iowa aforementioned. 
 
