@@ -28,6 +28,11 @@ Several subregions of Dows till are recognized within the Des Moines lobe. These
 
 The remaining physiographic subregions are primarily a product of loess thickness and local relief variation (rolling plains regions). The Paleozic Plateau is unique because it is a limestone landscape thinly capped by loess. The Southern Iowa Upland flats are also unique because the Pre-Illinoian Till in this area is not as nearly dissected as the other rolling regions. (I think it's because the Illinoian glacier advanced further than we think, compressed the till to a bulk density similar to densic till, and made it more resistant to post-glacial erosion. But I'm no geologist!). Nonetheless, the Illinoian Till Plain actually has evidence of Illinoian-aged Till. Incidently, the Illinoian glacier dammed up meltwaters of the Cedar River, and created Glacial Lake Calvin (the verdict still isn't out on this either, but it's a glacial lake!). Lastly, the Missouri and Mississippi River Floodplains have typical sedimentation associated with floodplains, i.e, they are sandy and gravelly near the channel and become increasingly fine towards the periphery. Outer parts of the Missouri River Floodplain have crazy-high clay content (~55%). Soils formed in this gunk are typically called 'Sunday soils', because you can only plow them one time during the week. The other times, they're either hard as concrete when dry, and stickier than molasses in the winter when wet. 
 
+## Iowan Erosion Surface
+I've avoided this for too long, but only because the whole place is one big mystery. Prior to 1960, the Iowan Erosion Surface (IES) was thought to be till from the Iowan Glaciation, but that hypothesis was debunked. 
+
+## Parent Material Influence on Soil Texture
+
 So, why do we care about all this? It's important to understand parent material provenance in order to map surface soil texture. And here, texture matters. The figure below gives evidence for texture differentiation of all the tills in Iowa aforementioned. 
 
 ![](https://github.com/MollicMeyer/Surface_texture/blob/master/Till%20Textures.png)
