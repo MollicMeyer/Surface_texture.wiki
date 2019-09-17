@@ -22,7 +22,7 @@ Several subregions of Dows till are recognized within the Des Moines lobe. These
 
 ![](https://github.com/MollicMeyer/Surface_texture/blob/master/RRV2.jpg)
 
-So what happened to the loess during the late-Wisconsinan time? The Sheldon Creek Formation was deposited prior to the Peoria Loess period, and is therefore capped by loess to the west of the Des Moines Lobe in the Hartley Plains (see below). But, the Sheldon creek can still occur at the surface where fluvial incision has eroded the loess cap. The Des Moines Lobe did not surge southward until toward the end of loess deposition and subsequently buried all previous deposits. To the east of the Des Moines Lobe, things get interesting. The Grundy Center Rolling Plains have a mixture of Pre-Illinoian and Sheldon Creek Till capped by Peoria Loess. The remaining physiographic subregions are primarily a product of loess thickness and local relief variation (rolling plains regions). The Paleozic Plateau is unique because it is a limestone landscape thinly capped by loess
+So what happened to the loess during the late-Wisconsinan time? The Sheldon Creek Formation was deposited prior to the Peoria Loess period, and is therefore capped by loess to the west of the Des Moines Lobe in the Hartley Plains (see below). But, the Sheldon creek can still occur at the surface where fluvial incision has eroded the loess cap. The Des Moines Lobe did not surge southward until toward the end of loess deposition and subsequently buried all previous deposits. To the east of the Des Moines Lobe, things get interesting. The Grundy Center Rolling Plains have a mixture of Pre-Illinoian and Sheldon Creek Till capped by Peoria Loess. The remaining physiographic subregions are primarily a product of loess thickness and local relief variation (rolling plains regions). The Paleozic Plateau is unique because it is a limestone landscape thinly capped by loess. 
 
 ![](https://github.com/MollicMeyer/Surface_texture/blob/master/PrintPhysSCTillv3.png)
 
@@ -30,7 +30,8 @@ So, why do we care about all this? It's important to understand parent material 
 
 ![](https://github.com/MollicMeyer/Surface_texture/blob/master/Till%20Textures.png)
 
+Furthermore, the relationships between parent material provenance and soil surface texture are clearly seen by the data gathered by the National Cooperative Soil Survey. 
 
-
+![](https://github.com/MollicMeyer/Surface_texture/blob/master/Iowa%20-%20Soil%20Texture%20Class%20(Surface)%20-%20800%20pixel.jpg)
 
 
