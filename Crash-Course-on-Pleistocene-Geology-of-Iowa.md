@@ -8,7 +8,7 @@ Now, a lot of stuff happened during this time, but let's fast forward from the P
 ![](https://github.com/MollicMeyer/Surface_texture/blob/master/glaciation.jpeg)
 
 ## Loess
-I didn't talk about that last glacial advance in the figure above did I? Well, that's because we need to talk about one more important thing. **LOESS** (pronounced 'luhss'). With all this moisture locked up as ice, things got very, very dusty in the winters. The source of this dust came from the warm summers when extreme glacial meltwater floods scoured out giant river valleys like the Missouri and Mississippi Rivers. All of the meltwater sediment
+I didn't talk about that last glacial advance in the figure above did I? Well, that's because we need to talk about one more important thing. **LOESS** (pronounced 'luhss'). With all this moisture locked up as ice, things got very, very dusty in the winters. The source of this dust came from the warm summers when extreme glacial meltwater floods scoured out giant river valleys like the Missouri and Mississippi Rivers. All of the meltwater sediment laid down in the floodplains could easily be picked up by violent ice-age westerly winds and tossed eastward (think of sand-dunes along the river, but instead at a scale that covered the entire state!). I say dust, because this wind-blown sediment was primarily silt-sized.  
 
 
 
