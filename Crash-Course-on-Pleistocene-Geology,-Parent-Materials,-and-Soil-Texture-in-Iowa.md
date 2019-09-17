@@ -31,7 +31,7 @@ The remaining physiographic subregions are primarily a product of loess thicknes
 ## Iowan Erosion Surface
 I've avoided this for too long, but only because the whole place is one big mystery. Prior to 1960, the Iowan Erosion Surface (IES) was thought to be till from the Iowan Glaciation, but that hypothesis was debunked. 
 
-## Parent Material Influence on Soil Texture
+# Parent Material Influence on Soil Texture
 
 So, why do we care about all this? It's important to understand parent material provenance in order to map surface soil texture. And here, texture matters. The figure below gives evidence for texture differentiation of all the tills in Iowa aforementioned. 
 
