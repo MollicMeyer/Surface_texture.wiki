@@ -17,7 +17,7 @@ So, for a majority of the state, we have this wind-blown silt, **loess**, coveri
 
 
 ## The Wisconsinan Glaciation and the Des Moines Lobe
-There are two distinct formations that make up the Wisconsin glacial advances in Iowa. An older advance, the Sheldon Creek Formation, was laid down ~ 46 kya to 29 kya. Much later on, things heated up, and the slippery little devil known as the Des Moines Lobe creeped back down to the extent shown in the map (right) of the first image. This was one of the fastest Lobe advances ever known to mankind, it only lasted from ~ 14 kya to 12 kya. The sediments deposited by the Des Moines Lobe are known as the Dows formation. 
+There are two distinct formations that make up the Wisconsin glacial advances in Iowa. An older advance, the Sheldon Creek Formation, was laid down ~ 46 kya to 29 kya. Much later on, things heated up, and the slippery little devil known as the Des Moines Lobe creeped back down to the extent shown in the map (right) of the first image. I say slippery devil, because it was a surge-type glacier, and was likely flowing on actual water, whereas most glaciers are frozen to their bed. This was one of the fastest lobe advances ever known to mankind, it only lasted from ~ 14 kya to 12 kya. The sediments deposited by the Des Moines Lobe are known as the Dows formation. 
 
 
 
