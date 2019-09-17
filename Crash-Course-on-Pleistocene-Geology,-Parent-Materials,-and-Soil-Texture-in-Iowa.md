@@ -37,6 +37,8 @@ So, why do we care about all this? It's important to understand parent material 
 
 ![](https://github.com/MollicMeyer/Surface_texture/blob/master/Till%20Textures.png)
 
+![](https://github.com/MollicMeyer/Surface_texture/blob/master/IA-PM800.png)
+
 Furthermore, the relationships between parent material provenance and soil surface texture are clearly seen by the data gathered by the National Cooperative Soil Survey. 
 
 ![](https://github.com/MollicMeyer/Surface_texture/blob/master/Iowa%20-%20Soil%20Texture%20Class%20(Surface)%20-%20800%20pixel.jpg)
