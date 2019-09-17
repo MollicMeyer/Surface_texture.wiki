@@ -15,11 +15,13 @@ So, for a majority of the state, we have this wind-blown silt, **loess**, coveri
 
 ![](https://github.com/MollicMeyer/Surface_texture/blob/master/IMG_0394.JPG)
 
-
 ## The Wisconsinan Glaciation and the Des Moines Lobe
 There are two distinct formations that make up the Wisconsin glacial advances in Iowa. An older advance, the Sheldon Creek Formation, was laid down ~ 46 kya to 29 kya. Much later on, things heated up, and the slippery little devil known as the Des Moines Lobe creeped back down to the extent shown in the map (right) of the first image. I say slippery devil, because it was a surge-type glacier, and was likely flowing on actual water, whereas most glaciers are frozen to their bed. This was one of the fastest lobe advances ever known to mankind, it only lasted from ~ 14 kya to 12 kya. The sediments deposited by the Des Moines Lobe are known as the Dows formation. 
 
-Several subregions of Dows till are recognized within the Des Moines lobe. These are, from oldest to youngest, the Bemis, Altamont, Algona Till plains, as well as Glacial Lake Wright. Hold on one second... did you read that right? a glacial lake? Yes, you did. Quite commonly ice can dam up glacial meltwater drainage, wherein a lake forms. We call sediments deposited in these environments **glaciolacustrine**. They are commonly high in silt and clay content, due to deposition in a low energy environment.
+Several subregions of Dows till are recognized within the Des Moines lobe. These are, from oldest to youngest, the Bemis, Altamont, Algona Till plains, as well as Glacial Lake Wright. Hold on one second... did you read that right? a glacial lake? Yes, you did. Quite commonly ice can dam up glacial meltwater drainage, wherein a lake forms. We call sediments deposited in these environments **glaciolacustrine**. They are commonly high in silt and clay content, due to deposition in a low energy environment. The resultant landscape is a broad,  weakly dissected, and **FLAT** landscape. For a frame of reference, the Red River Valley is a glacial lake plain. It's so flat, you can watch your dog run away for three weeks! Now, Glacial Lake Wright's topography is not nearly this flat, but you get my point. 
+
+![](https://github.com/MollicMeyer/Surface_texture/blob/master/RRV2.jpg)
+
 
 So what happened to the loess during this time? The Sheldon Creek Formation was deposited prior to the Peoria Loess period, and is therefore capped by loess to the west of the Des Moines Lobe in the Hartley Plains (see below). But, the Sheldon creek can still occur at the surface where fluvial incision has eroded the loess cap. The Des Moines Lobe did not surge southward until toward the end of loess deposition and subsequently buried all previous deposits.
 
