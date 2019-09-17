@@ -39,9 +39,15 @@ So, why do we care about all this? It's important to understand parent material 
 
 ![](https://github.com/MollicMeyer/Surface_texture/blob/master/Till%20Textures.png)
 
+Furthermore, the map below shows the extent and classification of soil parent materials (surficial geology) in Iowa. Now that you know their origins, it's obvious that there are three dominant processes controlling macro-scale variation.
+
+1. Loess deposition
+2. Wisconsinan glaciation
+3. Wisconsinan erosional events
+
 ![](https://github.com/MollicMeyer/Surface_texture/blob/master/IA-PM800.png)
 
-Furthermore, the relationships between parent material provenance and soil surface texture are clearly seen by the data gathered by the National Cooperative Soil Survey. 
+Furthermore, the relationships between parent material provenance and soil surface texture are clearly seen by the data gathered by the National Cooperative Soil Survey. The Des Moines Lobe is predominantly loam and clay loam and the IES has mainly loamy and sandy textures. The rolling plains near the western and eastern edges of the state are mostly silt loam. As the distance from the river valleys increases, the loess-covered central portions of the state are silty clay loam. River valleys have sandier textures. The Missouri River Floodplain Sunday soils are mostly silty clay. Lastly, Glacial Lake Wright has silty clay loam, silty clay, sandy clay loam textures. 
 
 ![](https://github.com/MollicMeyer/Surface_texture/blob/master/Iowa%20-%20Soil%20Texture%20Class%20(Surface)%20-%20800%20pixel.jpg)
 
