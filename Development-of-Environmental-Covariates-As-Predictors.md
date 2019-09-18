@@ -17,7 +17,7 @@ This was done by identifying **five** major rivers that could possibly contribut
 
 For each river polyline shapefile, the _euclidean distance_ tool in Arc was calculated. The tool also has a directional measure, which was critical, since are concerned with distance east of each river. Each raster was written in geoTIFF (100-m resolution to save space) format into the same folder to perform some conditional looping. YAY! our first piece of script in python v 2.7 with Arc!
 
-``## import modules`
+`## import modules`
 `import arcpy, os`
 `from arcpy import env`
 `##enable overwriting`
@@ -49,7 +49,7 @@ For each river polyline shapefile, the _euclidean distance_ tool in Arc was calc
 `for d in rList:`
     `if d[0] != 0:`
         `eastdistances = d[1]`
-        `eastdistances.save(outFolder + '//' + str(e[-4:len(e)]) + '.tif')``
+        `eastdistances.save(outFolder + '//' + str(e[-4:len(e)]) + '.tif')`
 
 
 
