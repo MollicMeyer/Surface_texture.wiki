@@ -49,6 +49,6 @@ for d in rList:
 for d in rList:
     if d[0] != 0:
         eastdistances = d[1]
-        eastdistances.save(outFolder + '//' + str(e[-4:len(e)]) + '.tif')```
+        eastdistances.save(outFolder + '//' + str(e[-4:len(e)]) + '.tif')
 
 
