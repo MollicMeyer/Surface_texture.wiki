@@ -15,7 +15,7 @@ This was done by identifying **five** major rivers that could possibly contribut
 
 ![](https://github.com/MollicMeyer/Surface_texture/blob/master/MajorRiversLoessSource.jpg)
 
-For each river polyline shapefile, the _euclidean distance_ tool in Arc was calculated. The tool also has a directional measure, which was critical, since are concerned with distance east of each river. Each raster was written in geoTIFF (100-m resolution to save space) format into the same folder to perform some conditional looping. YAY! our first piece of script in python v 2.7 with Arc!
+For each river polyline shapefile, the _euclidean distance_ tool in Arc was calculated. The tool also has a directional measure, which was critical, since we are concerned with distance east of each river. Each raster was written in geoTIFF (100-m resolution to save space) format into the same folder to perform some conditional looping. YAY! our first piece of script in python v 2.7 with Arc!
 
 ```## import modules
 import arcpy, os
