@@ -53,3 +53,5 @@ for d in rList:
 ```
 
 What does this look like? Here's an example of the Des Moines River, which basically bisects the state. 
+
+![](https://github.com/MollicMeyer/Surface_texture/blob/master/DesMoineEastWest.jpg)
